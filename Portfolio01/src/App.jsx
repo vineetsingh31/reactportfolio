@@ -2,16 +2,24 @@
 
 const App = () => {
   return (
-    <div>
+    <>
+    <div className="card">
+      <h1>
+        vineet singh
+      </h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis, explicabo!</p>
+ 
+    </div>
 
-     <h1>
-
-       "hellow haddi kaisi ho  "
-       </h1>
-   </div>
-   
-   
-     
+     <div className="card">
+      <h1>
+        vineet singh
+      </h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis, explicabo!</p>
+ 
+    </div>
+    
+    </>
   )
 }
 
